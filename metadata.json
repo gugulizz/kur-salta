@@ -1,0 +1,8 @@
+{
+  "name": "Kur šalta",
+  "description": "Pažiūrėkim kur dabar šalta. Programėlė parodo šalčiausią lietuvos vietą.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "prompt": ""
+}
